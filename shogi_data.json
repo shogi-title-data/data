@@ -1,6 +1,6 @@
 {
-  "dataVersion": 31,
-  "updatedAt": "2026-11-21",
+  "dataVersion": 32,
+  "updatedAt": "2026-11-29",
   "yearLabel": "2026年度",
   "titles": [
     {
@@ -615,11 +615,11 @@
       "bestOf": 7,
       "holder": "藤井聡太",
       "holderTerms": 5,
-      "challenger": null,
+      "challenger": "永瀬拓矢",
       "status": "upcoming",
       "sponsor": "スポーツニッポン新聞社・毎日新聞社",
       "broadcast": "ABEMA・囲碁将棋プラスで中継予定",
-      "note": "挑戦者決定リーグ進行中。七番勝負は2027年1月11日開幕、全7局の日程・会場が発表済み",
+      "note": "永瀬拓矢九段が挑戦者決定リーグ・プレーオフを制し、史上初の3期連続挑戦者に決定。七番勝負は2027年1月11日開幕、全7局の日程・会場が発表済み",
       "holderWins": 0,
       "challengerWins": 0,
       "games": [

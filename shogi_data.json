@@ -1,6 +1,6 @@
 {
-  "dataVersion": 32,
-  "updatedAt": "2026-11-29",
+  "dataVersion": 33,
+  "updatedAt": "2026-12-03",
   "yearLabel": "2026年度",
   "titles": [
     {
@@ -63,30 +63,6 @@
           "moves": 94,
           "opening": "角換わり",
           "summary": "角換わりから服部が穴熊、藤井は右玉で対抗する接戦となったが、2日目に藤井竜王が制し、4連勝のストレートで防衛。史上初の2期連続無敗でV6を達成した。"
-        },
-        {
-          "game": 5,
-          "start": "2026-12-02",
-          "days": 2,
-          "venue": "増上寺",
-          "city": "東京都港区",
-          "result": null
-        },
-        {
-          "game": 6,
-          "start": "2026-12-09",
-          "days": 2,
-          "venue": "指宿白水館",
-          "city": "鹿児島県指宿市",
-          "result": null
-        },
-        {
-          "game": 7,
-          "start": "2026-12-16",
-          "days": 2,
-          "venue": "常磐ホテル",
-          "city": "山梨県甲府市",
-          "result": null
         }
       ]
     },
